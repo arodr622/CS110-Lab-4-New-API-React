@@ -1,7 +1,7 @@
 # New York Times API
 
 ## Description
-This lab is a web application that fetches and displays the most popular articles from the New York Times Popular Article API. Users can sort by the most viewed, shared, or emailed articles across different time frames.
+This lab is a web application that fetches and displays the most popular articles from the New York Times Popular Article API. Users can sort by the most viewed, shared, or emailed articles across different time frames. The project is ran using the Live Server extension that launches a local server for the web page.
 
 ## Implementation Details
 
